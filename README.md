@@ -15,12 +15,8 @@ This system eliminates manual quotation preparation by:
 * Dynamically generating formatted `.docx` quotations using templates
 * Automatically opening the final document for review
 
-It supports **two major freight types**:
 
-* 📦 **LCL (Less than Container Load)**
-* 🚢 **CNTR (Full Container Load – 20FT / 40FT)**
 
----
 
 ## 🧠 Core Architecture
 
@@ -34,28 +30,7 @@ The system is modular and built around **two specialized engines**:
 
 ---
 
-## 📁 Project Structure
 
-```
-📁 quotation-generator/
-│
-├── main.py                 # Entry point (core workflow)
-├── lcl_quote.py            # LCL quotation engine
-├── cntr_quote.py           # Container quotation engine
-│
-├── 📂 quotation templates/
-│   ├── normal/             # LCL templates
-│   └── cntrs/              # Container templates
-│
-├── 📂 Output/              # Generated quotations
-│
-├── input_data_v3.xlsx      # Charges & container rates
-├── packages.xlsx           # Package & quote details
-│
-└── README.md
-```
-
----
 
 ## ⚙️ How the System Works
 
